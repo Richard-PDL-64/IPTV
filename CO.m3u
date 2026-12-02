@@ -85,7 +85,7 @@ http://181.224.255.210:8001/play/a0s8/index.m3u8
 http://38.224.175.2:8000/play/a011/index.m3u8
 
 #EXTINF:-1 tvg-id="29" tvg-name="MOVISTAR DEPORTES" tvg-logo="https://github.com/Richard-PDL-64/Imagenes-m3u8/blob/main/Movistar%20Deportes.jpg?raw=true" group-title="Canal",MOVISTAR DEPORTES
-http://190.108.93.180:8000/play/a017/index.m3u8
+http://191.97.61.32:8000/play/a0c7/index.m3u8
 
 #EXTINF:-1 tvg-id="30" tvg-name="ESPN" tvg-logo="https://github.com/Richard-PDL-64/Imagenes-m3u8/blob/main/ESPN.jpg?raw=true" group-title="Canal",ESPN
 http://181.66.249.246:8000/play/a0g3/index.m3u8
@@ -136,7 +136,7 @@ http://181.66.249.246:8000/play/a0fx/index.m3u8
 http://45.5.118.152:8000/play/a02m/index.m3u8
 
 #EXTINF:-1 tvg-id="46" tvg-name="SPACE" tvg-logo="https://github.com/Richard-PDL-64/Imagenes-m3u8/blob/main/Space.jpg?raw=true" group-title="Canal",SPACE
-http://190.108.93.180:8000/play/a05x/index.m3u8
+http://191.97.61.32:8000/play/a097/index.m3u8
 
 #EXTINF:-1 tvg-id="47" tvg-name="STAR" tvg-logo="https://github.com/Richard-PDL-64/Imagenes-m3u8/blob/main/Star.jpg?raw=true" group-title="Canal",STAR
 http://181.66.249.246:8000/play/a0g6/index.m3u8
